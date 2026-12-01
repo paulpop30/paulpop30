@@ -1,7 +1,7 @@
 ### 👋 Hi, I'm Pop Paul
 
 - 🎓 BSc in Mathematics & Computer Science (2023 – 2026, GPA: 9.05/10) | "Babeș-Bolyai" University, Cluj-Napoca
-- 💻 Associate Software Engineer @ Betfair Romania Development | Backend Systems & Event-Driven Architecture
+- 💻 Associate Software Engineer Betfair Romania Development | Backend Systems & Event-Driven Architecture
 
 ### About Me
 - Hi there! 😊 I’m an Associate Software Engineer at Betfair Romania Development, having transitioned into the role in June 2026 after serving as a Software Engineer Intern from December 2025 to June 2026. 🚀
